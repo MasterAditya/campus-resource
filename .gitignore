@@ -1,0 +1,16 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# SQLite database files
+campus_system/campus.db
+*.db
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+*.swp
